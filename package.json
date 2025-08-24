@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  },
+  "name": "football-halftime-app",
+  "version": "1.0.0",
+  "description": "A tiny web app that shows **live football matches** currently at **halftime (HT)** with scores **1–0** or **0–1**.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

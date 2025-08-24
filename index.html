@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>Football Halftime (1–0 / 0–1)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>⚽ Halftime Watch — 1–0 / 0–1</h1>
+    <p class="subtitle">
+      Filtering <strong>HT</strong> matches with scores <strong>1–0</strong> or <strong>0–1</strong>
+    </p>
+  </header>
+
+  <section class="controls">
+    <button id="refreshBtn" aria-label="Refresh results">🔄 Refresh</button>
+    
+    <label class="switch">
+      <input type="checkbox" id="autoRefreshToggle" />
+      <span class="slider"></span>
+    </label>
+    <span class="switch-label">Auto-refresh (60s)</span>
+
+    <span id="statusText" class="status">Idle</span>
+    <span id="lastUpdated" class="last-updated"></span>
+  </section>
+
+  <main>
+    <!-- Loading indicator -->
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Fetching latest halftime scores…</p>
+    </div>
+
+    <!-- Empty state -->
+    <div id="empty" class="empty hidden">
+      <div>No qualifying matches at the moment ⚠️</div>
+      <small>Try again later or enable auto-refresh.</small>
+    </div>
+
+    <!-- Table -->
+    <div class="table-wrap">
+      <table id="resultsTable" class="results">
+        <thead>
+          <tr>
+            <th>League</th>
+            <th>Home</th>
+            <th>Score</th>
+            <th>Away</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody id="resultsBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <small>⚡ Powered by API-Football (API-Sports) • This is a fan-made tool.</small>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
